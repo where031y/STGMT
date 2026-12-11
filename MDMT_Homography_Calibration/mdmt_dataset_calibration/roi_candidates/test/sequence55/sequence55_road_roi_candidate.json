@@ -1,0 +1,146 @@
+{
+  "protocol": "MDMT automatic feature-consensus ROI candidate 1.0",
+  "split": "test",
+  "sequence": "sequence55",
+  "frame_name": "00000550.jpg",
+  "coordinate_system": "original image pixels, upper-left origin, x right, y down",
+  "status": "candidate_review_required",
+  "selection_note": "Candidate polygons are the expanded convex hulls of full-frame SIFT/RANSAC consensus ground-plane candidates. This is not a semantic road segmentation. Inspect the preview and correct regions that include buildings, sidewalks, vegetation, or vehicles.",
+  "camera0_road_polygons": [
+    [
+      [
+        1549,
+        1079
+      ],
+      [
+        476,
+        1079
+      ],
+      [
+        0,
+        746
+      ],
+      [
+        0,
+        735
+      ],
+      [
+        520,
+        113
+      ],
+      [
+        581,
+        69
+      ],
+      [
+        744,
+        0
+      ],
+      [
+        929,
+        0
+      ],
+      [
+        1081,
+        16
+      ],
+      [
+        1368,
+        87
+      ],
+      [
+        1499,
+        673
+      ]
+    ]
+  ],
+  "camera1_road_polygons": [
+    [
+      [
+        1817,
+        703
+      ],
+      [
+        1790,
+        1063
+      ],
+      [
+        1143,
+        1079
+      ],
+      [
+        701,
+        1079
+      ],
+      [
+        767,
+        486
+      ],
+      [
+        769,
+        476
+      ],
+      [
+        1019,
+        237
+      ],
+      [
+        1541,
+        457
+      ],
+      [
+        1776,
+        598
+      ]
+    ]
+  ],
+  "source_method": {
+    "features": "SIFT after CLAHE",
+    "lowe_ratio": 0.78,
+    "ransac_threshold_px": 3.0,
+    "ransac_max_iterations": 5000,
+    "ransac_confidence": 0.999,
+    "opencv_rng_seed": 0,
+    "deduplication_distance_px": 4.0,
+    "roi_expansion_factor": 1.25
+  },
+  "feature_counts": {
+    "camera0_keypoints": 26261,
+    "camera1_keypoints": 30000,
+    "ratio_test_matches": 490,
+    "ransac_inliers": 101,
+    "distinct_consensus_matches": 93
+  },
+  "matrix_refinement": "least-squares refit on distinct consensus matches",
+  "consensus_hull_coverage_fraction": {
+    "camera0": 0.43100754523016827,
+    "camera1": 0.23488857582193798
+  },
+  "consensus_fit_residual_px": {
+    "mean": 1.4528251474227394,
+    "rmse": 1.6345944774044558,
+    "max": 3.267777693675706
+  },
+  "candidate_homography_camera1_to_camera0": [
+    [
+      1.2116964889628223,
+      9.521315991971347,
+      -4099.31311771387
+    ],
+    [
+      -4.2991130241271724,
+      2.309418676847794,
+      5999.416860651719
+    ],
+    [
+      0.001272265448017318,
+      0.0026610352570494507,
+      1.0
+    ]
+  ],
+  "independent_held_out_validation_performed": false,
+  "image_sha256": [
+    "8312f0852570a52ceaf0aacf0f3ab18cf9860a8d9f3f396113ff442125458322",
+    "16a3b30aa0015e84f56b56839dd8e96d2ed33ca6056c2181530fe1f72140ac71"
+  ]
+}

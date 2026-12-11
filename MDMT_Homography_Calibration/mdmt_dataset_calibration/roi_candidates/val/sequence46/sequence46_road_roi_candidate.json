@@ -1,0 +1,182 @@
+{
+  "protocol": "MDMT automatic feature-consensus ROI candidate 1.0",
+  "split": "val",
+  "sequence": "sequence46",
+  "frame_name": "00000002.jpg",
+  "coordinate_system": "original image pixels, upper-left origin, x right, y down",
+  "status": "candidate_review_required",
+  "selection_note": "Candidate polygons are the expanded convex hulls of full-frame SIFT/RANSAC consensus ground-plane candidates. This is not a semantic road segmentation. Inspect the preview and correct regions that include buildings, sidewalks, vegetation, or vehicles.",
+  "camera0_road_polygons": [
+    [
+      [
+        1797,
+        72
+      ],
+      [
+        1729,
+        810
+      ],
+      [
+        1668,
+        898
+      ],
+      [
+        1620,
+        938
+      ],
+      [
+        1447,
+        1070
+      ],
+      [
+        1368,
+        1079
+      ],
+      [
+        490,
+        1079
+      ],
+      [
+        445,
+        560
+      ],
+      [
+        454,
+        323
+      ],
+      [
+        465,
+        275
+      ],
+      [
+        554,
+        0
+      ],
+      [
+        1630,
+        0
+      ],
+      [
+        1688,
+        21
+      ],
+      [
+        1739,
+        39
+      ],
+      [
+        1785,
+        60
+      ]
+    ]
+  ],
+  "camera1_road_polygons": [
+    [
+      [
+        1644,
+        1063
+      ],
+      [
+        1641,
+        1070
+      ],
+      [
+        1601,
+        1079
+      ],
+      [
+        470,
+        1079
+      ],
+      [
+        334,
+        886
+      ],
+      [
+        322,
+        639
+      ],
+      [
+        376,
+        207
+      ],
+      [
+        417,
+        72
+      ],
+      [
+        441,
+        12
+      ],
+      [
+        458,
+        0
+      ],
+      [
+        1307,
+        0
+      ],
+      [
+        1349,
+        39
+      ],
+      [
+        1570,
+        276
+      ],
+      [
+        1582,
+        363
+      ]
+    ]
+  ],
+  "source_method": {
+    "features": "SIFT after CLAHE",
+    "lowe_ratio": 0.78,
+    "ransac_threshold_px": 3.0,
+    "ransac_max_iterations": 5000,
+    "ransac_confidence": 0.999,
+    "opencv_rng_seed": 0,
+    "deduplication_distance_px": 4.0,
+    "roi_expansion_factor": 1.25
+  },
+  "feature_counts": {
+    "camera0_keypoints": 30000,
+    "camera1_keypoints": 30000,
+    "ratio_test_matches": 1318,
+    "ransac_inliers": 759,
+    "distinct_consensus_matches": 677
+  },
+  "matrix_refinement": "least-squares refit on distinct consensus matches",
+  "consensus_hull_coverage_fraction": {
+    "camera0": 0.4689361631457027,
+    "camera1": 0.45851420235145834
+  },
+  "consensus_fit_residual_px": {
+    "mean": 1.1952489834835807,
+    "rmse": 1.3609061812069216,
+    "max": 3.984338829399933
+  },
+  "candidate_homography_camera1_to_camera0": [
+    [
+      -0.04286086802829295,
+      -1.009641761079011,
+      1723.9323740138284
+    ],
+    [
+      1.020010858563179,
+      -0.041957067196331084,
+      -431.26987815908655
+    ],
+    [
+      3.0186072946638474e-06,
+      1.0748196787009454e-05,
+      1.0
+    ]
+  ],
+  "independent_held_out_validation_performed": false,
+  "image_sha256": [
+    "02b68574a1b6b5b32b79f1193553270ee9df17e48d5101482a6d6d04b4f419be",
+    "a3f9522477dec728712549c0d651fd7284735704c4bebbddff40ada30248980c"
+  ]
+}

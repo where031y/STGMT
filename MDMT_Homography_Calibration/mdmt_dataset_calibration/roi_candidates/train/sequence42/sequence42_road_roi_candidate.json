@@ -1,0 +1,122 @@
+{
+  "protocol": "MDMT automatic feature-consensus ROI candidate 1.0",
+  "split": "train",
+  "sequence": "sequence42",
+  "frame_name": "00000001.jpg",
+  "coordinate_system": "original image pixels, upper-left origin, x right, y down",
+  "status": "candidate_review_required",
+  "selection_note": "Candidate polygons are the expanded convex hulls of full-frame SIFT/RANSAC consensus ground-plane candidates. This is not a semantic road segmentation. Inspect the preview and correct regions that include buildings, sidewalks, vegetation, or vehicles.",
+  "camera0_road_polygons": [
+    [
+      [
+        1555,
+        0
+      ],
+      [
+        1545,
+        268
+      ],
+      [
+        1352,
+        1079
+      ],
+      [
+        157,
+        1079
+      ],
+      [
+        320,
+        172
+      ],
+      [
+        382,
+        61
+      ],
+      [
+        677,
+        0
+      ]
+    ]
+  ],
+  "camera1_road_polygons": [
+    [
+      [
+        1485,
+        1079
+      ],
+      [
+        218,
+        1079
+      ],
+      [
+        3,
+        795
+      ],
+      [
+        41,
+        0
+      ],
+      [
+        486,
+        0
+      ],
+      [
+        1378,
+        59
+      ],
+      [
+        1398,
+        133
+      ]
+    ]
+  ],
+  "source_method": {
+    "features": "SIFT after CLAHE",
+    "lowe_ratio": 0.78,
+    "ransac_threshold_px": 3.0,
+    "ransac_max_iterations": 5000,
+    "ransac_confidence": 0.999,
+    "opencv_rng_seed": 0,
+    "deduplication_distance_px": 4.0,
+    "roi_expansion_factor": 1.25
+  },
+  "feature_counts": {
+    "camera0_keypoints": 26159,
+    "camera1_keypoints": 26981,
+    "ratio_test_matches": 744,
+    "ransac_inliers": 293,
+    "distinct_consensus_matches": 266
+  },
+  "matrix_refinement": "least-squares refit on distinct consensus matches",
+  "consensus_hull_coverage_fraction": {
+    "camera0": 0.4835244399954638,
+    "camera1": 0.5259547966317135
+  },
+  "consensus_fit_residual_px": {
+    "mean": 1.258675375050501,
+    "rmse": 1.4449145485757553,
+    "max": 4.113179457479075
+  },
+  "candidate_homography_camera1_to_camera0": [
+    [
+      -0.19088659611724987,
+      -0.8317758130599527,
+      1418.6561648011725
+    ],
+    [
+      0.8169058057611492,
+      0.04934668375762818,
+      -147.78980254025285
+    ],
+    [
+      -0.00014616858295451928,
+      0.000136058337336914,
+      1.0
+    ]
+  ],
+  "independent_held_out_validation_performed": false,
+  "image_sha256": [
+    "3bd2126cb3cfd587e78045936da44ef24e27eab5f85c246b08b7c3dae573eed2",
+    "fd699778448127793a58e41d689e3654aed528c77d0a9e6b0d460a53825f279e"
+  ]
+}

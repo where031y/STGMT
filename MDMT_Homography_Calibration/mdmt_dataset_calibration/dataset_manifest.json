@@ -1,0 +1,687 @@
+{
+  "protocol_version": "mdmt-ground-homography-1.0",
+  "dataset_root_hint": "F:\\datasets new multi-object\\MDMT",
+  "direction": "camera 1 (split/2) to camera 0 (split/1)",
+  "frame_selection": "earliest common image filename in numeric order; may be changed to another synchronized frame before annotation",
+  "coordinate_system": "original image pixels, upper-left origin, x right, y down",
+  "estimator": {
+    "method": "OpenCV findHomography with RANSAC",
+    "threshold_px": 3.0,
+    "max_iterations": 5000,
+    "confidence": 0.999,
+    "rng_seed": 0,
+    "minimum_fit_points": 8,
+    "minimum_held_out_points": 4,
+    "maximum_held_out_rmse_px_for_pass": 5.0
+  },
+  "calibrations": [
+    {
+      "split": "train",
+      "sequence": "sequence23",
+      "selected_frame": "00000006.jpg",
+      "camera0_image": "train/1/23-1/00000006.jpg",
+      "camera1_image": "train/2/23-2/00000006.jpg",
+      "image_sha256": [
+        "5d0f2430b92f472e918cce6705a3b00dff127f36a525329d2369605ad83c958f",
+        "2795a3078ae1e41486cb9a565bde4f2c2bee6b4969c23edb1f0caa70c92e0e79"
+      ],
+      "common_frame_count": 439,
+      "camera0_only_frame_count": 261,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence23/control_points.csv",
+      "annotation_image_sha256": [
+        "5d0f2430b92f472e918cce6705a3b00dff127f36a525329d2369605ad83c958f",
+        "2795a3078ae1e41486cb9a565bde4f2c2bee6b4969c23edb1f0caa70c92e0e79"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "sequence25",
+      "selected_frame": "00000002.jpg",
+      "camera0_image": "train/1/25-1/00000002.jpg",
+      "camera1_image": "train/2/25-2/00000002.jpg",
+      "image_sha256": [
+        "1ce2490534d7d532b7a631f010cb5b8e98ad4126b88a408b0329f7d3545c9edb",
+        "e478c499d5d54000c796baf93103c9ad552d761eb9719363c166b5133d9e3e26"
+      ],
+      "common_frame_count": 319,
+      "camera0_only_frame_count": 181,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence25/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence27",
+      "selected_frame": "00000362.jpg",
+      "camera0_image": "train/1/27-1/00000362.jpg",
+      "camera1_image": "train/2/27-2/00000362.jpg",
+      "image_sha256": [
+        "736a5273331a09885f6df0826cb06b280ca1cee9f292132a05b8428b29b1ca44",
+        "db781c43ef7b96bc1e00b36eba2a700a9226899a0e90b8cb23ae808d330500d1"
+      ],
+      "common_frame_count": 208,
+      "camera0_only_frame_count": 132,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence27/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence28",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "train/1/28-1/00000001.jpg",
+      "camera1_image": "train/2/28-2/00000001.jpg",
+      "image_sha256": [
+        "5c59e440f27f935481eeab59f131be01d2b3977405e2a7fbc17eb604599b73a7",
+        "d22ac2fd4e94e4bb2ee443e9c98d5bec339d304e4ac09bf910ba65d81f9f536b"
+      ],
+      "common_frame_count": 449,
+      "camera0_only_frame_count": 251,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence28/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence29",
+      "selected_frame": "00000003.jpg",
+      "camera0_image": "train/1/29-1/00000003.jpg",
+      "camera1_image": "train/2/29-2/00000003.jpg",
+      "image_sha256": [
+        "d689130f74ad524b3ced41aaf10bc59125ceb14f89b72be2d1b76ade68423002",
+        "f40078a7b52136a34cf9104338fa3423c7ce49143426f48f1d0bc3efdac905d8"
+      ],
+      "common_frame_count": 415,
+      "camera0_only_frame_count": 285,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence29/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence30",
+      "selected_frame": "00000002.jpg",
+      "camera0_image": "train/1/30-1/00000002.jpg",
+      "camera1_image": "train/2/30-2/00000002.jpg",
+      "image_sha256": [
+        "79b5a939ccb7a50b20add0bd49928e7be5df12d2d46dac2c25f024516390c4f9",
+        "b90da5a84d239fd6585a3565de38706e1b51bceadf15d9047604292089e69449"
+      ],
+      "common_frame_count": 427,
+      "camera0_only_frame_count": 273,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence30/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence32",
+      "selected_frame": "00000402.jpg",
+      "camera0_image": "train/1/32-1/00000402.jpg",
+      "camera1_image": "train/2/32-2/00000402.jpg",
+      "image_sha256": [
+        "739c58eb0b60bb33bbbf01b85cc056472199b5abfbe1847484a5be3306338890",
+        "85e13adfcdfff9aec6116159e2db1635cc98f0138b0a153463e568c91f463557"
+      ],
+      "common_frame_count": 184,
+      "camera0_only_frame_count": 116,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence32/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence39",
+      "selected_frame": "00000303.jpg",
+      "camera0_image": "train/1/39-1/00000303.jpg",
+      "camera1_image": "train/2/39-2/00000303.jpg",
+      "image_sha256": [
+        "24b082711b5144450349a82a0c540ec09dc0fd31d46ecf0c4dda53b378222d2b",
+        "efc10664d5709b1321584333dfb6bf12444e0067a7566f43fc7ef432d484c8fd"
+      ],
+      "common_frame_count": 236,
+      "camera0_only_frame_count": 164,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence39/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence42",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "train/1/42-1/00000001.jpg",
+      "camera1_image": "train/2/42-2/00000001.jpg",
+      "image_sha256": [
+        "3bd2126cb3cfd587e78045936da44ef24e27eab5f85c246b08b7c3dae573eed2",
+        "fd699778448127793a58e41d689e3654aed528c77d0a9e6b0d460a53825f279e"
+      ],
+      "common_frame_count": 269,
+      "camera0_only_frame_count": 181,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence42/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence44",
+      "selected_frame": "00000141.jpg",
+      "camera0_image": "train/1/44-1/00000141.jpg",
+      "camera1_image": "train/2/44-2/00000141.jpg",
+      "image_sha256": [
+        "565e0296535713748f37cd348599192ca0048ac8840999681edd628754240927",
+        "6b7bac36d4dc3d6e62192edd77a5bb3c76740efc4eb77a314dc4b10fc6901e8a"
+      ],
+      "common_frame_count": 221,
+      "camera0_only_frame_count": 139,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence44/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence45",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "train/1/45-1/00000001.jpg",
+      "camera1_image": "train/2/45-2/00000001.jpg",
+      "image_sha256": [
+        "9d3a58cbe8c6f9aec30e8a5d14d18d0e1e5b4df50ac2740a0b395ec3bdb5b20e",
+        "757d528e5bb6b86808f1e583aefb0a16b495d2a55f048cfc48184afab05df7ec"
+      ],
+      "common_frame_count": 246,
+      "camera0_only_frame_count": 154,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence45/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence50",
+      "selected_frame": "00000241.jpg",
+      "camera0_image": "train/1/50-1/00000241.jpg",
+      "camera1_image": "train/2/50-2/00000241.jpg",
+      "image_sha256": [
+        "53976b9b0c82897027dd4da826ccc78f287fed3323485b4334411a0c604daa83",
+        "7fc70bc6cf3789e91d2d3c2fb0e0864568f822ffe9cce0b7ccc1c0765876c535"
+      ],
+      "common_frame_count": 290,
+      "camera0_only_frame_count": 170,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence50/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence51",
+      "selected_frame": "00000122.jpg",
+      "camera0_image": "train/1/51-1/00000122.jpg",
+      "camera1_image": "train/2/51-2/00000122.jpg",
+      "image_sha256": [
+        "b0e8d87f8526cd58359e83e48f47417d741cb73a26c105d15a8355e0f6ddf9e2",
+        "b9244b705560df496d14dbe3ff30e28d789dfd50982a30f17e6ac6eea52321c1"
+      ],
+      "common_frame_count": 263,
+      "camera0_only_frame_count": 167,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence51/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence53",
+      "selected_frame": "00000201.jpg",
+      "camera0_image": "train/1/53-1/00000201.jpg",
+      "camera1_image": "train/2/53-2/00000201.jpg",
+      "image_sha256": [
+        "239fb559290c042be7316bf6debd4d7c7c1f5b3e9c161b3a457927f64dfb6dbb",
+        "1d00e5117e9adcb18158c644abbf79f6adb8743147d52d3471a69976e4b331ce"
+      ],
+      "common_frame_count": 303,
+      "camera0_only_frame_count": 197,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence53/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence54",
+      "selected_frame": "00000484.jpg",
+      "camera0_image": "train/1/54-1/00000484.jpg",
+      "camera1_image": "train/2/54-2/00000484.jpg",
+      "image_sha256": [
+        "645f36f3b38b4c3db7762e3b0fc688b61f7d8c91d9d36c84f14ae8bbb7952ef3",
+        "ee92495921eb082a7e87819bf6bcb97272fc2862b53c4acef30a48e78d814277"
+      ],
+      "common_frame_count": 139,
+      "camera0_only_frame_count": 81,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence54/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence58",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "train/1/58-1/00000001.jpg",
+      "camera1_image": "train/2/58-2/00000001.jpg",
+      "image_sha256": [
+        "ea404204f3e41f0b45c28cf8d12eae1ebba2e01c48c1cb602f3fa4ecfe22e3b5",
+        "57d86f97fb7649fdba88d8b9a656a7745f997acbb804eac04978f5130147ffe2"
+      ],
+      "common_frame_count": 249,
+      "camera0_only_frame_count": 141,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence58/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence63",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "train/1/63-1/00000001.jpg",
+      "camera1_image": "train/2/63-2/00000001.jpg",
+      "image_sha256": [
+        "25da10e39a9ebd4ce934fb775d87718da1315d823762b7c9645ed074e40d3e75",
+        "ed502e6009514abcc9dcd7c504d34f47285ef8ad2b0183236dacaf6fe8105009"
+      ],
+      "common_frame_count": 434,
+      "camera0_only_frame_count": 266,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence63/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence64",
+      "selected_frame": "00000211.jpg",
+      "camera0_image": "train/1/64-1/00000211.jpg",
+      "camera1_image": "train/2/64-2/00000211.jpg",
+      "image_sha256": [
+        "ba8d1744a2f0e76cf98ff6bf4644e72e2139902a7c5f470c5846c51ac0f9e125",
+        "a61f4102008a76a3fe16b9b0f3f795e06e513a09efb4cbd918d34aaa75d15b22"
+      ],
+      "common_frame_count": 318,
+      "camera0_only_frame_count": 172,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence64/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence65",
+      "selected_frame": "00000331.jpg",
+      "camera0_image": "train/1/65-1/00000331.jpg",
+      "camera1_image": "train/2/65-2/00000331.jpg",
+      "image_sha256": [
+        "04e269e5cc73b02b1effa087b7d8e7665a9b1f256eddad24706e3bc47f7b0303",
+        "fa2e4066d29d3436d05f50c35e2683c6215b575dfd6608e8a3f6dbe27f699b53"
+      ],
+      "common_frame_count": 232,
+      "camera0_only_frame_count": 138,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence65/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence66",
+      "selected_frame": "00000401.jpg",
+      "camera0_image": "train/1/66-1/00000401.jpg",
+      "camera1_image": "train/2/66-2/00000401.jpg",
+      "image_sha256": [
+        "4b0a11fce86f9f0a37139e4f2cebf6d25993c01e24870245363665cc195bab61",
+        "f93172108c1aec550227b95980d23feb425927f6e4017797f1c5f82cf3077a3d"
+      ],
+      "common_frame_count": 189,
+      "camera0_only_frame_count": 111,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence66/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence69",
+      "selected_frame": "00000002.jpg",
+      "camera0_image": "train/1/69-1/00000002.jpg",
+      "camera1_image": "train/2/69-2/00000002.jpg",
+      "image_sha256": [
+        "100ce4fbc221d94ab7b83036a06d2faff59c4c35d7f17eb55716b900f4b37f56",
+        "897ff851d1c102879cc01ec65fd68e011ab8af0f9941b27f94fbdbc7e2faee6c"
+      ],
+      "common_frame_count": 433,
+      "camera0_only_frame_count": 267,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence69/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence70",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "train/1/70-1/00000001.jpg",
+      "camera1_image": "train/2/70-2/00000001.jpg",
+      "image_sha256": [
+        "7c9a91f3501c274e15d565b0d9a431a5f6a6bcb77345f25ea59d4a52f04d630d",
+        "c5cbbdd7d9b8f9770f99aa59fdb22057e5602923071da8fa64275d50e4a30792"
+      ],
+      "common_frame_count": 219,
+      "camera0_only_frame_count": 129,
+      "camera1_only_frame_count": 0,
+      "points_csv": "train/sequence70/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence74",
+      "selected_frame": "00000006.jpg",
+      "camera0_image": "train/1/74-1/00000006.jpg",
+      "camera1_image": "train/2/74-2/00000006.jpg",
+      "image_sha256": [
+        "55dfc0fabd8eb6df6160f7956bef3277d3f2734ad2fc73a169d3e715a3c8d6d0",
+        "df8b381ca00ef6febc27916210947834d3502529c392b82ea79f94ae86eaa30c"
+      ],
+      "common_frame_count": 301,
+      "camera0_only_frame_count": 176,
+      "camera1_only_frame_count": 136,
+      "points_csv": "train/sequence74/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence76",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "train/1/76-1/00000001.jpg",
+      "camera1_image": "train/2/76-2/00000001.jpg",
+      "image_sha256": [
+        "a8bb7d38b224b98cfe3c4210ac39bed1cd59022755107e67f1e6b52a17dec483",
+        "9119f4ebb326541af65d4ccd7eb02f90aa2c67c3d7ab29c0f240f706f8bf8d5e"
+      ],
+      "common_frame_count": 207,
+      "camera0_only_frame_count": 128,
+      "camera1_only_frame_count": 111,
+      "points_csv": "train/sequence76/control_points.csv"
+    },
+    {
+      "split": "train",
+      "sequence": "sequence78",
+      "selected_frame": "00000103.jpg",
+      "camera0_image": "train/1/78-1/00000103.jpg",
+      "camera1_image": "train/2/78-2/00000103.jpg",
+      "image_sha256": [
+        "f69375687ec3a0e70cb31bab37f2b7b076c6b743c12580e0d19a6d287ef172da",
+        "5b2619a72dbb51b4e93368d23ef3b3a94ebb6ee867cd1b8a3021234f49c32233"
+      ],
+      "common_frame_count": 152,
+      "camera0_only_frame_count": 79,
+      "camera1_only_frame_count": 77,
+      "points_csv": "train/sequence78/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence26",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "test/1/26-1/00000001.jpg",
+      "camera1_image": "test/2/26-2/00000001.jpg",
+      "image_sha256": [
+        "9747b84a84d540d95cbe6f3d38b395d53d284699cada34775073e821db385426",
+        "cfb9c817e2368dcfca404a7e83453eabe741d60687e2af0d7f325d1d7be65a00"
+      ],
+      "common_frame_count": 300,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence26/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence31",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "test/1/31-1/00000001.jpg",
+      "camera1_image": "test/2/31-2/00000001.jpg",
+      "image_sha256": [
+        "fbe7f924e151ef8310886c01419e3c2a9c4c9966de83924be49cdfc2ac3fc212",
+        "85d7552361be5687be091c718daeb23d79ef1822c997f792a9b08d7e66d6f0a0"
+      ],
+      "common_frame_count": 360,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence31/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence34",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "test/1/34-1/00000001.jpg",
+      "camera1_image": "test/2/34-2/00000001.jpg",
+      "image_sha256": [
+        "4268e9aaad62702fde22b67dd37e3a6d7b00479766898d4a9f1b6066c420c671",
+        "35c8367ba8d81a12396a36089499814f86eeb4356e96f762c83985dcc0352fac"
+      ],
+      "common_frame_count": 300,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence34/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence48",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "test/1/48-1/00000001.jpg",
+      "camera1_image": "test/2/48-2/00000001.jpg",
+      "image_sha256": [
+        "abf7b2a8cb602d89d0bbecf7cd9357cadd58ac7cd20c0c48d5db59b15b19d3a7",
+        "96ab96791e375715390a6e0ab7d764872e826a35859cc03e3fd07dc937768f0b"
+      ],
+      "common_frame_count": 700,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence48/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence52",
+      "selected_frame": "00000191.jpg",
+      "camera0_image": "test/1/52-1/00000191.jpg",
+      "camera1_image": "test/2/52-2/00000191.jpg",
+      "image_sha256": [
+        "6cdaf77c34b7831e38bd7d9fb4b9d86b3c65d8ef939e2875dc8031119273a032",
+        "84e5fb2f9fa6e681d38d54b07ef7cbbc626b1f61a74f24b770fbf6fbb5940879"
+      ],
+      "common_frame_count": 360,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence52/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence55",
+      "selected_frame": "00000550.jpg",
+      "camera0_image": "test/1/55-1/00000550.jpg",
+      "camera1_image": "test/2/55-2/00000550.jpg",
+      "image_sha256": [
+        "8312f0852570a52ceaf0aacf0f3ab18cf9860a8d9f3f396113ff442125458322",
+        "16a3b30aa0015e84f56b56839dd8e96d2ed33ca6056c2181530fe1f72140ac71"
+      ],
+      "common_frame_count": 151,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence55/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence56",
+      "selected_frame": "00000251.jpg",
+      "camera0_image": "test/1/56-1/00000251.jpg",
+      "camera1_image": "test/2/56-2/00000251.jpg",
+      "image_sha256": [
+        "5c050da4233e05d616f26952387f86ed390a8728aadd5eb6bb70ac4cd5c36840",
+        "9f9af16a0f66a9549749f973744f9199ae9da71e981af7cc985dbb2f4649b6b2"
+      ],
+      "common_frame_count": 400,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence56/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence57",
+      "selected_frame": "00000211.jpg",
+      "camera0_image": "test/1/57-1/00000211.jpg",
+      "camera1_image": "test/2/57-2/00000211.jpg",
+      "image_sha256": [
+        "66a8a43149efffc986d5ffa565c64dfad9c95c0ec1e28809cdf251d1d70a07cd",
+        "3bdc06afc5272904fcffd7052cd07a054786de8998ed004f731d501856562528"
+      ],
+      "common_frame_count": 490,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence57/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence59",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "test/1/59-1/00000001.jpg",
+      "camera1_image": "test/2/59-2/00000001.jpg",
+      "image_sha256": [
+        "5b55c28bea0bf29d82d35a87e5a1871863adce75c3f731a6ce05dc5fee9d6e3f",
+        "bdfa35a89eb6e609e7a12cb7dbf7573b2592a9e9794d8fd0f9d0f426aa771c71"
+      ],
+      "common_frame_count": 700,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence59/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence61",
+      "selected_frame": "00000211.jpg",
+      "camera0_image": "test/1/61-1/00000211.jpg",
+      "camera1_image": "test/2/61-2/00000211.jpg",
+      "image_sha256": [
+        "b7b035c71cb9c0bb7912c259004d65b27314283cd9819167f0e606c1c5b8283c",
+        "2295a0950fece38e7ac897b98a5c78eb9fd2005d46ef85780a74a2e6ec56061f"
+      ],
+      "common_frame_count": 270,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence61/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence62",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "test/1/62-1/00000001.jpg",
+      "camera1_image": "test/2/62-2/00000001.jpg",
+      "image_sha256": [
+        "bbed6de90f0b50d79d04bb2acfa97fa27b2f49c70b59e6b59357708130669fb6",
+        "85270a7c66e22875df9266d4181482e02f32319bee22bdc4e2936baed7adc500"
+      ],
+      "common_frame_count": 700,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence62/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence68",
+      "selected_frame": "00000391.jpg",
+      "camera0_image": "test/1/68-1/00000391.jpg",
+      "camera1_image": "test/2/68-2/00000391.jpg",
+      "image_sha256": [
+        "472de86aa430b3a4fcc298e0bf18521e42d707af16fdf6aef653e7cde24ed6f5",
+        "0ddc1e66d7bded9d536a5c4c41a00f1e2eb919c2e3913c32edd1c267102e1c19"
+      ],
+      "common_frame_count": 310,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence68/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence71",
+      "selected_frame": "00000201.jpg",
+      "camera0_image": "test/1/71-1/00000201.jpg",
+      "camera1_image": "test/2/71-2/00000201.jpg",
+      "image_sha256": [
+        "fd015ac6dbe3931100bb85d6ea7e1760b8d28010facdd7bdd8c143372dc0f43c",
+        "8a4711ac4b0aac2fba176b5f232b20d0e93778bdc60442bc55921908a161d7a9"
+      ],
+      "common_frame_count": 250,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence71/control_points.csv"
+    },
+    {
+      "split": "test",
+      "sequence": "sequence73",
+      "selected_frame": "00000109.jpg",
+      "camera0_image": "test/1/73-1/00000109.jpg",
+      "camera1_image": "test/2/73-2/00000109.jpg",
+      "image_sha256": [
+        "4e53143838561cb19108e51854e737d5f942531815d996153b19925954c68cb3",
+        "1fec7fbcc2bd6abbbea593f0d37ac628d40844a2812963503d6ced9bdd3993c5"
+      ],
+      "common_frame_count": 592,
+      "camera0_only_frame_count": 0,
+      "camera1_only_frame_count": 0,
+      "points_csv": "test/sequence73/control_points.csv",
+      "annotation_image_sha256": [
+        "4e53143838561cb19108e51854e737d5f942531815d996153b19925954c68cb3",
+        "1fec7fbcc2bd6abbbea593f0d37ac628d40844a2812963503d6ced9bdd3993c5"
+      ]
+    },
+    {
+      "split": "val",
+      "sequence": "sequence22",
+      "selected_frame": "00000201.jpg",
+      "camera0_image": "val/1/22-1/00000201.jpg",
+      "camera1_image": "val/2/22-2/00000201.jpg",
+      "image_sha256": [
+        "91839a7ce2819169ecc11830f6b0116579637703e91457ad7c25c81ce273e2d8",
+        "889b077c4a784859929b29b36708440e1f602011e4916fab5ca382e787323461"
+      ],
+      "common_frame_count": 177,
+      "camera0_only_frame_count": 104,
+      "camera1_only_frame_count": 107,
+      "points_csv": "val/sequence22/control_points.csv"
+    },
+    {
+      "split": "val",
+      "sequence": "sequence36",
+      "selected_frame": "00000001.jpg",
+      "camera0_image": "val/1/36-1/00000001.jpg",
+      "camera1_image": "val/2/36-2/00000001.jpg",
+      "image_sha256": [
+        "8a692cff43e442234ffc86daf6e2e79fbee2a864addb2c59256e65b0f6725dc4",
+        "00aa16acd47047e48c09caffbbf352730cad6b25d3406a9187651c6a90b5343f"
+      ],
+      "common_frame_count": 154,
+      "camera0_only_frame_count": 94,
+      "camera1_only_frame_count": 100,
+      "points_csv": "val/sequence36/control_points.csv"
+    },
+    {
+      "split": "val",
+      "sequence": "sequence46",
+      "selected_frame": "00000002.jpg",
+      "camera0_image": "val/1/46-1/00000002.jpg",
+      "camera1_image": "val/2/46-2/00000002.jpg",
+      "image_sha256": [
+        "02b68574a1b6b5b32b79f1193553270ee9df17e48d5101482a6d6d04b4f419be",
+        "a3f9522477dec728712549c0d651fd7284735704c4bebbddff40ada30248980c"
+      ],
+      "common_frame_count": 112,
+      "camera0_only_frame_count": 60,
+      "camera1_only_frame_count": 80,
+      "points_csv": "val/sequence46/control_points.csv"
+    },
+    {
+      "split": "val",
+      "sequence": "sequence49",
+      "selected_frame": "00000002.jpg",
+      "camera0_image": "val/1/49-1/00000002.jpg",
+      "camera1_image": "val/2/49-2/00000002.jpg",
+      "image_sha256": [
+        "a07fd77790053e05641031f8fbba328fdecd93e8c4a8b1811a55dac1b2abf0dc",
+        "721d41314dc3352db345f205138acc30130de7fe2373f1a29fed492e5004161a"
+      ],
+      "common_frame_count": 199,
+      "camera0_only_frame_count": 114,
+      "camera1_only_frame_count": 109,
+      "points_csv": "val/sequence49/control_points.csv"
+    },
+    {
+      "split": "val",
+      "sequence": "sequence72",
+      "selected_frame": "00000142.jpg",
+      "camera0_image": "val/1/72-1/00000142.jpg",
+      "camera1_image": "val/2/72-2/00000142.jpg",
+      "image_sha256": [
+        "4f8ee294a5adbf24a06b9f9e68a5ec8bf8c076f7712e73878ef0511704f451f4",
+        "b84de9290e61bb6962bc510c2560529d1e1825a2aa62e7654e0c23a60f7381cc"
+      ],
+      "common_frame_count": 104,
+      "camera0_only_frame_count": 57,
+      "camera1_only_frame_count": 68,
+      "points_csv": "val/sequence72/control_points.csv"
+    }
+  ]
+}

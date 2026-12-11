@@ -1,0 +1,110 @@
+{
+  "protocol": "MDMT automatic feature-consensus ROI candidate 1.0",
+  "split": "train",
+  "sequence": "sequence27",
+  "frame_name": "00000362.jpg",
+  "coordinate_system": "original image pixels, upper-left origin, x right, y down",
+  "status": "candidate_review_required",
+  "selection_note": "Candidate polygons are the expanded convex hulls of full-frame SIFT/RANSAC consensus ground-plane candidates. This is not a semantic road segmentation. Inspect the preview and correct regions that include buildings, sidewalks, vegetation, or vehicles.",
+  "camera0_road_polygons": [
+    [
+      [
+        1390,
+        953
+      ],
+      [
+        535,
+        1032
+      ],
+      [
+        40,
+        461
+      ],
+      [
+        45,
+        451
+      ]
+    ]
+  ],
+  "camera1_road_polygons": [
+    [
+      [
+        1761,
+        381
+      ],
+      [
+        1155,
+        851
+      ],
+      [
+        101,
+        1021
+      ],
+      [
+        69,
+        637
+      ],
+      [
+        101,
+        476
+      ],
+      [
+        122,
+        386
+      ],
+      [
+        233,
+        370
+      ]
+    ]
+  ],
+  "source_method": {
+    "features": "SIFT after CLAHE",
+    "lowe_ratio": 0.78,
+    "ransac_threshold_px": 3.0,
+    "ransac_max_iterations": 5000,
+    "ransac_confidence": 0.999,
+    "opencv_rng_seed": 0,
+    "deduplication_distance_px": 4.0,
+    "roi_expansion_factor": 1.25
+  },
+  "feature_counts": {
+    "camera0_keypoints": 28593,
+    "camera1_keypoints": 29997,
+    "ratio_test_matches": 443,
+    "ransac_inliers": 16,
+    "distinct_consensus_matches": 14
+  },
+  "matrix_refinement": "least-squares refit on distinct consensus matches",
+  "consensus_hull_coverage_fraction": {
+    "camera0": 0.0839271298289505,
+    "camera1": 0.2295592614341178
+  },
+  "consensus_fit_residual_px": {
+    "mean": 0.8076596842356824,
+    "rmse": 0.9587129403585284,
+    "max": 1.5413045280160074
+  },
+  "candidate_homography_camera1_to_camera0": [
+    [
+      -0.031086931854169886,
+      -0.04776422323210286,
+      71.89189524451184
+    ],
+    [
+      -0.22865161930273065,
+      -0.2904211315502725,
+      463.69948574074857
+    ],
+    [
+      -0.0004941198754463405,
+      -0.0006336418549962679,
+      1.0
+    ]
+  ],
+  "independent_held_out_validation_performed": false,
+  "image_sha256": [
+    "736a5273331a09885f6df0826cb06b280ca1cee9f292132a05b8428b29b1ca44",
+    "db781c43ef7b96bc1e00b36eba2a700a9226899a0e90b8cb23ae808d330500d1"
+  ]
+}
